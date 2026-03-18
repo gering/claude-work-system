@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r /Users/robse/Projekte/Plugins/claude-knowledge-system/plugins/knowledge-system /Users/robse/Projekte/Plugins/claude-plugins/plugins/)",
+      "Bash(cp -r /Users/robse/Projekte/Plugins/claude-work-system/plugins/work-system /Users/robse/Projekte/Plugins/claude-plugins/plugins/)",
+      "Bash(rm -rf /Users/robse/Projekte/Plugins/claude-plugins/plugins/)",
+      "Bash(mkdir -p /Users/robse/Projekte/Plugins/claude-plugins/plugins)",
+      "Bash(cp -R /Users/robse/Projekte/Plugins/claude-knowledge-system/plugins/knowledge-system/ /Users/robse/Projekte/Plugins/claude-plugins/plugins/knowledge-system/)",
+      "Bash(cp -R /Users/robse/Projekte/Plugins/claude-work-system/plugins/work-system/ /Users/robse/Projekte/Plugins/claude-plugins/plugins/work-system/)"
+    ]
+  }
+}
